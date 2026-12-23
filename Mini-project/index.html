@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mini project: quán cà phê Góc Nhỏ" />
+    <title>Góc Nhỏ Coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. HEADER + NAV
+         Luyện: chương 8 (biến <ul> thành thanh menu), chương 7 (trạng thái link) -->
+    <header class="site-header" id="top">
+      <p class="logo">Góc Nhỏ <span class="logo-accent">Coffee</span></p>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link active" href="#about">Giới thiệu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#menu">Thực đơn</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#recipe">Công thức</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Liên hệ</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- 2. HERO
+           Luyện: chương 5 (padding, margin auto), chương 6 (font-size, letter-spacing) -->
+      <section class="hero">
+        <h1 class="hero-title">Một tách cà phê, một góc bình yên</h1>
+        <p class="hero-subtitle">Mở cửa mỗi ngày từ 7:00 đến 22:00</p>
+        <a class="button" href="#menu">Xem thực đơn</a>
+        <a class="button button-outline" href="#contact">Đặt bàn</a>
+      </section>
+
+      <!-- 3. GIỚI THIỆU
+           Luyện: chương 2 (selector, combinator), chương 6 (typography) -->
+      <section class="section" id="about">
+        <h2 class="section-title">Giới thiệu</h2>
+        <p class="lead">
+          Góc Nhỏ là quán cà phê nhỏ nằm trong một con hẻm yên tĩnh giữa lòng
+          thành phố.
+        </p>
+        <p>
+          Chúng mình dùng <strong>hạt cà phê Arabica Cầu Đất</strong>, rang mộc
+          mỗi tuần. Đồ uống được pha <em>thủ công</em> và luôn phục vụ tận bàn.
+          Đọc thêm về <a href="#recipe">cách chúng mình pha cà phê</a>.
+        </p>
+        <blockquote class="quote">
+          “Cà phê ngon không cần vội, chỉ cần một người chịu ngồi lại.”
+          <cite class="quote-author">Chủ quán</cite>
+        </blockquote>
+      </section>
+
+      <!-- 4. THỰC ĐƠN
+           Luyện: chương 8 (list-style, ::marker), chương 3 (màu nền), chương 5 (box model) -->
+      <section class="section" id="menu">
+        <h2 class="section-title">Thực đơn</h2>
+
+        <div class="menu-group">
+          <h3 class="menu-heading">Cà phê</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              Cà phê đen đá <span class="price">25.000đ</span>
+            </li>
+            <li class="menu-item">
+              Cà phê sữa đá <span class="price">29.000đ</span>
+            </li>
+            <li class="menu-item">
+              Bạc xỉu <span class="price">32.000đ</span>
+            </li>
+            <li class="menu-item menu-item-special">
+              Cà phê muối <span class="price">35.000đ</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group">
+          <h3 class="menu-heading">Trà &amp; khác</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              Trà đào cam sả <span class="price">39.000đ</span>
+            </li>
+            <li class="menu-item">
+              Trà sen vàng <span class="price">42.000đ</span>
+            </li>
+            <li class="menu-item menu-item-soldout">
+              Cacao nóng <span class="price">Hết món</span>
+            </li>
+          </ul>
+        </div>
+
+        <p class="note">* Món có dấu ★ là món đặc biệt của quán.</p>
+      </section>
+
+      <!-- 5. CÔNG THỨC
+           Luyện: chương 8 (<ol>, list-style-type, list-style-position), chương 4 (đơn vị ch, em) -->
+      <section class="section" id="recipe">
+        <h2 class="section-title">Công thức cà phê muối</h2>
+        <ol class="steps">
+          <li>Pha 25ml cà phê phin đậm.</li>
+          <li>Đánh bông 40ml kem béo với một chút muối.</li>
+          <li>Cho đá và sữa đặc vào ly.</li>
+          <li>Rót cà phê vào, sau đó phủ lớp kem muối lên trên.</li>
+        </ol>
+        <div class="tip">
+          <p class="tip-title">Mẹo nhỏ</p>
+          <p>
+            Đừng khuấy ngay. Hãy uống từng ngụm để cảm nhận lớp kem mặn trước.
+          </p>
+        </div>
+      </section>
+
+      <!-- 6. LIÊN HỆ
+           Luyện: chương 7 (link: mailto, tel, :visited, :focus), chương 2 (selector thuộc tính [href^=...]) -->
+      <section class="section" id="contact">
+        <h2 class="section-title">Liên hệ</h2>
+        <ul class="contact-list">
+          <li>Địa chỉ: 12/3 Hẻm Hoa Sữa, Quận 3, TP.HCM</li>
+          <li>
+            Điện thoại:
+            <a class="contact-link" href="tel:0901234567">0901 234 567</a>
+          </li>
+          <li>
+            Email:
+            <a class="contact-link" href="mailto:hello@gocnho.vn"
+              >hello@gocnho.vn</a
+            >
+          </li>
+          <li>
+            Facebook:
+            <a class="contact-link" href="https://facebook.com" target="_blank"
+              >facebook.com/gocnho</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- 7. FOOTER
+         Luyện: chương 3 (màu, opacity), chương 6 (font-size nhỏ, text-align) -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Góc Nhỏ Coffee. Làm bằng HTML &amp; CSS.</p>
+      <a class="back-to-top" href="#top">Lên đầu trang ↑</a>
+    </footer>
+  </body>
+</html>

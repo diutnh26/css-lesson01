@@ -1,0 +1,299 @@
+/* =========================================================
+   MINI PROJECT: Góc Nhỏ Coffee
+   Ôn tập chương 1–8. Làm lần lượt từng bài TODO bên dưới.
+   Mẹo: sau mỗi bài, lưu file và xem trình duyệt thay đổi gì.
+   ========================================================= */
+
+/* ---------- BÀI 0: CHUẨN BỊ (chương 1, 5) ----------
+   TODO:
+   - Đặt box-sizing: border-box cho mọi phần tử (dùng selector *)
+   - Bỏ margin mặc định của body
+*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.google-sans {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+
+/* ---------- BÀI 1: MÀU SẮC (chương 3) ----------
+   TODO:
+   - Chọn 1 bảng màu "cà phê": nâu đậm, kem, màu nhấn (ví dụ cam đất)
+   - Lưu thành biến trong :root (--coffee, --cream, --accent...)
+   - Thử viết cùng một màu bằng 3 cách: hex, rgb(), hsl()
+   - body: đặt background-color và color, nhớ kiểm tra độ tương phản
+*/
+
+/* ---------- BÀI 2: TYPOGRAPHY (chương 6) ----------
+   TODO:
+   - body: font-family có fallback (ví dụ: Georgia, "Times New Roman", serif)
+   - body: font-size 1rem, line-height 1.6
+   - h1, h2, h3: dùng 1 font khác (sans-serif) bằng grouping selector
+   - .section-title: text-transform uppercase + letter-spacing
+   - .lead: chữ to hơn (1.25rem), font-style italic
+*/
+
+:root{
+    --dark-blue: #1b466b;
+    --light-blue: #628db2;
+    --butter: #f3f398;
+    --light-yellow: #f7f7d9;
+
+}
+
+body{
+    background-color: var(--light-blue);
+    color: var(--butter);
+    font-family: "Google Sans", sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* ---------- BÀI 3: HEADER + NAV (chương 8) ----------
+   TODO:
+   - .site-header: padding, background-color, text-align center
+   - .logo: font-size lớn, font-weight bold
+   - .logo-accent: đổi màu sang màu nhấn
+   - .nav-list: bỏ list-style, bỏ padding/margin mặc định
+   - .nav-item: display inline-block để các mục nằm ngang
+   - .nav-item: margin ngang giữa các mục
+*/
+.site-header{
+    width: 100%;
+    border-bottom: 2px solid var(--dark-blue);
+    background-color: var(--light-yellow);
+    color: var(--dark-blue);
+    padding: 4px 24px;
+    display: inline-flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+/* ---------- BÀI 4: LINK (chương 7) ----------
+   TODO:
+   - .nav-link: bỏ gạch chân, đặt màu
+   - Viết đủ 4 trạng thái theo thứ tự LVHA:
+     :link, :visited, :hover, :active
+   - Thêm :focus (dùng outline) cho người dùng bàn phím
+   - .nav-link.active: làm nổi bật mục đang chọn (border-bottom)
+   - Link trong đoạn văn (.section p a): màu khác link trên nav
+*/
+.nav-list{
+    list-style: none;
+    display: inline-flex;
+    margin-left: 18px;
+    align-items: center;
+}
+
+.nav-link{
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-size: 1.2rem;
+    margin-left: 18px;
+}
+
+.nav-link:hover,
+.nav-link:focus{
+    color: var(--light-blue);
+    opacity: 0.8;
+    border-bottom: 2px solid var(--light-blue);
+}
+
+.nav-link:active{
+    border-bottom: 2px solid var(--light-blue);
+}
+
+/* ---------- BÀI 5: HERO + BUTTON (chương 4, 5) ----------
+   TODO:
+   - .hero: padding lớn (dùng rem), text-align center
+   - .hero-title: font-size dùng rem, thử đổi sang vw xem khác gì
+   - .hero-subtitle: max-width 40ch, căn giữa bằng margin: 0 auto
+   - .button: display inline-block, padding, border-radius, bỏ gạch chân
+   - .button-outline: nền trong suốt, có border
+   - .button:hover: đổi màu nền
+*/
+
+/* ---------- BÀI 6: SECTION + BOX MODEL (chương 4, 5) ----------
+   TODO:
+   - .main: max-width 800px, căn giữa bằng margin auto
+   - .section: padding, margin-bottom, background-color
+   - .section: thêm border và border-radius
+   - Quan sát margin collapsing giữa .section-title và đoạn văn
+   - .quote: border-left dày, padding-left, font-style italic
+   - .quote-author: display block, text-align right
+*/
+
+main{
+    max-width: 1280px;
+    margin: 24px auto;
+}
+
+.hero{
+    margin: 24px auto;
+    text-align: center;
+}
+
+.hero-title{
+    font-size: 3.5rem;
+}
+
+.hero-subtitle{
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+}
+
+.button{
+    display: inline-block;
+    color: var(--dark-blue);
+    text-decoration: none;
+    border: 3px solid var(--light-yellow);
+    background-color: var(--light-yellow);
+    padding: 4px 24px;
+    font-size: 1.2rem;
+    border-radius: 999px;
+}
+
+.button:hover{
+    border: 3px solid var(--dark-blue);
+    color: var(--light-blue);
+}
+
+.section{
+    line-height: 2;
+    border: 2px solid var(--dark-blue);
+    border-radius: 18px;
+    background-color: var(--light-yellow);
+    color: var(--dark-blue);
+    margin-bottom: 24px;
+    padding: 24px;
+}
+
+h2{
+    font-size: 2rem;
+    border-bottom: 2px solid var(--dark-blue);
+    margin-top: -8px;
+    margin-bottom: 16px;
+}
+
+#about blockquote{
+    margin-top: 16px;
+    border: 1px solid var(--dark-blue);
+    padding: 16px;
+    border-left: 5px solid var(--dark-blue);
+    background-color: #fafaed;
+}
+
+/* ---------- BÀI 7: THỰC ĐƠN (chương 2, 8) ----------
+   TODO:
+   - .menu-list: đổi list-style-type (thử square, circle, "☕ ")
+   - .menu-item::marker: đổi màu và cỡ chữ của dấu đầu dòng
+   - .price: font-weight bold + màu nhấn + margin-left để tách khỏi tên món
+   - .menu-item-special::marker: dùng content "★ "
+   - .menu-item-soldout: text-decoration line-through, opacity 0.5
+   - .note: font-size nhỏ (0.875rem), màu nhạt hơn
+*/
+
+
+h3{
+    font-size: 1.5rem;
+}
+
+.menu-list{
+    list-style-type: square;
+    padding-left: 2em;
+}
+
+.menu-item-special::marker{
+    content: "★ ";
+}
+
+/* ---------- BÀI 8: CÔNG THỨC (chương 8) ----------
+   TODO:
+   - .steps: list-style-type decimal-leading-zero (01, 02...)
+   - So sánh list-style-position: inside và outside
+   - .steps li: thêm margin-bottom giữa các bước
+   - .tip: nền màu nhạt, padding, border dashed
+   - .tip-title: font-weight bold, text-transform uppercase
+*/
+
+.steps{
+    list-style-position: inside;
+    list-style-type: decimal-leading-zero;
+    padding-left: 5%;
+}
+
+
+/* ---------- BÀI 9: LIÊN HỆ (chương 2, 7) ----------
+   TODO:
+   - .contact-list: bỏ list-style, mỗi dòng cách nhau một chút
+   - Dùng selector thuộc tính để tô màu khác nhau:
+     a[href^="tel:"], a[href^="mailto:"], a[target="_blank"]
+   - .contact-link:hover: thêm text-decoration underline
+*/
+
+.contact-list{
+    list-style: none;
+}
+
+.contact-list a:hover{
+ color: var(--light-blue);
+}
+
+
+
+/* ---------- BÀI 10: FOOTER (chương 3, 6) ----------
+   TODO:
+   - .site-footer: nền tối, chữ sáng, text-align center, padding
+   - .site-footer p: font-size 0.875rem
+   - .back-to-top: màu nhấn, :hover thì đổi màu
+*/
+
+.site-footer{
+    text-align: center;
+    line-height: 1.3;
+    border-top: 2px solid var(--butter);
+    background-color: var(--dark-blue);
+    font-size: 1.5rem;
+    color: var(--light-yellow);
+    padding: 8px 24px;
+}
+
+.back-to-top{
+    border: 1px solid var(--light-yellow);
+    background-color: var(--light-yellow);
+    border-radius: 999px;
+    padding: 4px 24px;
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.back-to-top:hover,
+.back-to-top:focus{
+    color: var(--light-blue);
+}
+
+
+/* ---------- THỬ THÁCH THÊM (không bắt buộc) ----------
+   - Tính specificity của: .nav .nav-link.active và #contact a
+     Cái nào thắng? Thử viết cả hai rồi kiểm tra.
+   - Dùng child combinator (>) và descendant combinator (khoảng trắng)
+     cho .menu-group, xem khác nhau ở đâu.
+   - Dùng list-style-image với một ảnh icon nhỏ.
+*/
