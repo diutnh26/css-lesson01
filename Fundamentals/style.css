@@ -1,0 +1,134 @@
+/* Bảng màu: tím mận đậm + vàng bơ nhạt */
+:root {
+  --plum: #4a1942; /* dark plum */
+  --butter: #f9e8b1; /* light butter */
+}
+
+/* width tính luôn cả padding và border */
+* {
+  box-sizing: border-box;
+}
+
+.google-sans {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "GRAD" 0;
+}
+
+body {
+  background-color: var(--plum);
+  color: var(--plum);
+  font-family: "Google Sans", sans-serif;
+}
+
+header {
+  margin: 20px auto;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--butter);
+}
+
+header .nav {
+  width: 75%; /* cùng chiều rộng với main, footer */
+  padding: 0; /* chữ sát mép trái khung main, footer */
+  margin: 0px auto;
+}
+
+.nav .nav-list {
+  list-style: none;
+  padding: 0; /* bỏ thụt lề mặc định của <ul> */
+  margin: 0;
+}
+
+.nav a {
+  color: var(--butter);
+  line-height: 1.5;
+  font-size: 1.5rem;
+  text-decoration: none; /* bỏ gạch chân mặc định của link */
+}
+
+.nav a:hover,
+.nav a:focus {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+
+.main,
+.footer {
+  width: 75%;
+  margin: 0 auto 20px;
+  padding: 12px 24px;
+  line-height: 1.5;
+  font-size: 1.5rem;
+  background-color: var(--butter);
+}
+
+main {
+  margin-bottom: 20px;
+}
+
+main h2 {
+  text-align: left;
+  color: var(--plum);
+  margin: 0;
+  margin-top: 8px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+#text {
+  font-size: 2rem;
+}
+
+#text p {
+  text-decoration: none;
+  margin-top: 4px;
+}
+
+.intro{
+  margin-bottom: 4px;
+}
+
+#text blockquote {
+  border: 2px solid var(--plum);
+  border-left: 5px solid var(--plum);
+  padding: 24px;
+  color: #945294;
+  background-color: #fff4d1;
+}
+
+#text ul,
+#text ol {
+  padding: 12px 24px;
+  list-style-position: inside;
+  border: 4px solid var(--plum);
+  border-radius: 24px;
+  outline: 4px solid #945294;
+  background-color: #fef9e9;
+  width: 100%;
+}
+
+#text ul{
+  list-style-type: circle;
+}
+
+#text ol{
+  list-style-type: upper-roman;
+}
+
+a {
+  color: var(--plum);
+}
+
+mark {
+  background-color: var(--plum);
+  color: var(--butter);
+}

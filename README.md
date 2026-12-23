@@ -41,9 +41,9 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 - [X] **3. Colors**: named colors, hex, `rgb()`/`rgba()`, `hsl()`/`hsla()`; `color` vs `background-color`; opacity and contrast
 - [X] **4. Units & Sizes**: absolute units (`px`) vs relative units (`%`, `em`, `rem`, `vw`, `vh`, `ch`); `width`/`height`, `min-*`/`max-*`
 - [X] **5. Box Model**: content, `padding`, `border`, `margin`; shorthand values; `box-sizing: border-box`; margin collapsing; centering with `margin: auto`
-- [ ] **6. Typography**: `font-family` and fallback stacks, web fonts, `font-size`, `font-weight`, `font-style`, `line-height`, `letter-spacing`, `text-align`, `text-decoration`, `text-transform`
-- [ ] **7. Styling Links**: link states in LVHA order (`:link`, `:visited`, `:hover`, `:active`), plus `:focus` for keyboard users
-- [ ] **8. List Styles**: `list-style-type`, `list-style-position`, `list-style-image`, custom markers with `::marker`, turning lists into navigation bars
+- [X] **6. Typography**: `font-family` and fallback stacks, web fonts, `font-size`, `font-weight`, `font-style`, `line-height`, `letter-spacing`, `text-align`, `text-decoration`, `text-transform`
+- [X] **7. Styling Links**: link states in LVHA order (`:link`, `:visited`, `:hover`, `:active`), plus `:focus` for keyboard users
+- [X] **8. List Styles**: `list-style-type`, `list-style-position`, `list-style-image`, custom markers with `::marker`, turning lists into navigation bars
 - [ ] **9. Mini Project**: put chapters 1–8 together on a small styled page
 
 ### Part 2: Layout
