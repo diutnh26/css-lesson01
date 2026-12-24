@@ -44,13 +44,13 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 - [X] **6. Typography**: `font-family` and fallback stacks, web fonts, `font-size`, `font-weight`, `font-style`, `line-height`, `letter-spacing`, `text-align`, `text-decoration`, `text-transform`
 - [X] **7. Styling Links**: link states in LVHA order (`:link`, `:visited`, `:hover`, `:active`), plus `:focus` for keyboard users
 - [X] **8. List Styles**: `list-style-type`, `list-style-position`, `list-style-image`, custom markers with `::marker`, turning lists into navigation bars
-- [ ] **9. Mini Project**: put chapters 1–8 together on a small styled page
+- [X] **9. Mini Project**: put chapters 1–8 together on a small styled page
 
 ### Part 2: Layout
 
-- [ ] **10. Display**: `block`, `inline`, `inline-block`, `none`; `display: none` vs `visibility: hidden`
-- [ ] **11. Floats**: `float`, `clear`, wrapping text around images, the clearfix technique, `display: flow-root`
-- [ ] **12. Columns**: multi-column text with `column-count`, `column-gap`, `column-rule`, `column-span`
+- [X] **10. Display**: `block`, `inline`, `inline-block`, `none`; `display: none` vs `visibility: hidden`
+- [X] **11. Floats**: `float`, `clear`, wrapping text around images, the clearfix technique, `display: flow-root`
+- [X] **12. Columns**: multi-column text with `column-count`, `column-gap`, `column-rule`, `column-span`
 - [ ] **13. Position**: `static`, `relative`, `absolute`, `fixed`, `sticky`; offsets (`top`, `right`, `bottom`, `left`); `z-index` and stacking context
 - [ ] **14. Flexbox**: flex container and items; `flex-direction`, `flex-wrap`, `justify-content`, `align-items`, `align-content`, `gap`; `flex-grow`, `flex-shrink`, `flex-basis`, `order`
 - [ ] **15. Grid Layout**: `grid-template-columns`/`rows`, the `fr` unit, `repeat()`, `minmax()`, `grid-area`, `grid-template-areas`, line-based placement

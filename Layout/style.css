@@ -1,0 +1,228 @@
+/* =========================================================
+   PHẦN 1: NỀN TẢNG (chương 1–8), đã làm sẵn
+   Chỉ có màu, chữ, box model, link và list. Chưa có layout.
+   ========================================================= */
+
+/* Bảng màu: tím mận đậm + vàng bơ nhạt */
+:root {
+  --plum: #4a1942;
+  --butter: #f9e8b1;
+  --darker-butter: #efd272;
+  --very-light-plum: #b77ab7;
+  --light-plum: #945294;
+  --cream: #fef9e9;
+}
+
+/* Reset: bỏ khoảng cách mặc định, width tính cả padding và border */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--plum);
+  color: var(--plum);
+  font-family: "Google Sans", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.main,
+.footer {
+  width: 75%;
+  margin: 24px auto;
+}
+
+.header {
+  padding: 4px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--darker-butter);
+  background-color: var(--plum);
+  border-bottom: 1px solid var(--very-light-plum);
+  position: sticky;
+  top: 0;
+}
+
+.nav-list {
+  list-style: none;
+}
+
+a {
+  color: var(--plum);
+}
+
+a:hover,
+a:focus {
+  color: var(--light-plum);
+}
+
+.section,
+.footer {
+  margin-bottom: 24px;
+  padding: 24px;
+  background-color: var(--butter);
+  border-radius: 12px;
+}
+
+h2 {
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--plum);
+}
+
+.box {
+  padding: 12px;
+  border: 2px solid var(--plum);
+  background-color: var(--light-plum);
+  color: #fff;
+}
+
+/* Khung viền để dễ nhìn thấy phần tử cha */
+.float-demo,
+.columns,
+.position-parent,
+.flex-container,
+.grid-container,
+.banner,
+.card {
+  padding: 16px;
+  border: 2px solid var(--plum);
+  background-color: var(--cream);
+}
+
+.float-image {
+  width: 200px;
+}
+
+/* =========================================================
+   PHẦN 2: LAYOUT (chương 10–18), tự viết CSS dưới mỗi bài
+   ========================================================= */
+
+/* ---------- CHƯƠNG 10: DISPLAY (#display) ----------
+   TODO:
+   - Thử width và height cho span.box: vì sao không có tác dụng?
+   - Đổi span.box sang inline-block rồi thử lại
+   - .box-hidden: so sánh display: none và visibility: hidden
+   - .nav-list li: cho menu nằm ngang bằng inline-block
+*/
+
+span.box {
+  border-radius: 999px;
+  display: inline-block;
+  padding: 8px 36px;
+  margin: 8px auto;
+}
+
+div.box{
+  border-radius: 12px;
+}
+
+.box-hidden {
+  visibility: hidden;
+}
+
+.nav-list li {
+  display: inline-block;
+  margin-right: 16px;
+}
+
+.nav-list li:last-child {
+  margin-right: 0;
+}
+
+.nav-list li a {
+  color: var(--butter);
+  text-decoration: none;
+}
+
+.nav-list li a:hover {
+  color: var(--cream);
+  border-bottom: 1px solid var(--butter);
+}
+
+/* ---------- CHƯƠNG 11: FLOAT (#float) ----------
+   TODO:
+   - .float-image: float sang trái, thêm margin để tách khỏi chữ
+   - .float-demo: sửa lỗi ảnh tràn khung bằng display: flow-root
+   - .after-float: bỏ flow-root, thử dùng clear thay thế
+*/
+
+.float-image{
+  float: left;
+  margin: 0 12px 8px 0;
+}
+
+.float-demo{
+  display: flow-root;
+}
+
+.float-demo::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ---------- CHƯƠNG 12: COLUMNS (#columns) ----------
+   TODO:
+   - .columns: chia 3 cột, thêm column-gap và column-rule
+   - .columns h3: cho tiêu đề trải dài qua tất cả các cột
+*/
+
+.columns{
+  columns: 3 200px;
+  column-gap: 4rem;
+  column-rule: 1px solid var(--plum);
+}
+
+.columns p{
+  break-inside: avoid;
+}
+
+.columns h3{
+  column-span: all;
+  margin-bottom: 8px;
+}
+
+/* ---------- CHƯƠNG 13: POSITION (#position) ----------
+   TODO:
+   - .badge: đưa vào góc trên bên phải của .position-parent
+   - Bỏ position ở khung cha: .badge chạy đi đâu?
+   - .header: dính ở đầu trang khi cuộn (cần thêm màu nền, z-index)
+*/
+
+/* ---------- CHƯƠNG 14: FLEXBOX (#flexbox) ----------
+   TODO:
+   - .flex-container: xếp các box thành hàng ngang, thêm gap
+   - Thử từng giá trị của justify-content
+   - Thêm height cho khung, rồi thử align-items
+   - Cho box rộng 200px và dùng flex-wrap để xuống dòng
+   - Cho một box giãn ra bằng flex-grow
+*/
+
+/* ---------- CHƯƠNG 15: GRID (#grid) ----------
+   TODO:
+   - .grid-container: tạo 2 cột 1fr 3fr, thêm gap
+   - Header và Footer trải hết 2 cột
+   - Làm lại bằng grid-template-areas
+*/
+
+/* ---------- CHƯƠNG 16: IMAGES (#images) ----------
+   TODO:
+   - .photo: ảnh đang tràn khung, sửa bằng max-width: 100%
+   - .photo: đặt height 200px, so sánh object-fit: cover và contain
+   - .banner: đặt height, dùng photo.svg làm ảnh nền
+*/
+
+/* ---------- CHƯƠNG 17: MEDIA QUERIES ----------
+   TODO (mobile-first):
+   - .card-list: 1 cột trên điện thoại
+   - Từ 600px: 2 cột. Từ 900px: 3 cột
+*/
+
+/* ---------- CHƯƠNG 18: CARD PROJECT (#cards) ----------
+   TODO:
+   - .card: thêm ảnh, border-radius và box-shadow
+   - Đẩy link "Xem thêm" xuống đáy để 3 card thẳng hàng
+*/

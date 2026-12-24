@@ -191,11 +191,18 @@ h2{
 }
 
 #about blockquote{
+    font-style: oblique;
     margin-top: 16px;
     border: 1px solid var(--dark-blue);
     padding: 16px;
     border-left: 5px solid var(--dark-blue);
     background-color: #fafaed;
+}
+
+#about .quote-author{
+    display: block;
+    font-style: normal;
+    font-weight: 900;
 }
 
 /* ---------- BÀI 7: THỰC ĐƠN (chương 2, 8) ----------
@@ -221,6 +228,7 @@ h3{
 .menu-item-special::marker{
     content: "★ ";
 }
+
 
 /* ---------- BÀI 8: CÔNG THỨC (chương 8) ----------
    TODO:

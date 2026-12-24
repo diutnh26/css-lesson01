@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Trang luyện tập CSS Layout" />
+    <title>Luyện tập CSS Layout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <h1 class="logo">CSS Layout</h1>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#display">Display</a></li>
+          <li><a href="#float">Float</a></li>
+          <li><a href="#columns">Columns</a></li>
+          <li><a href="#position">Position</a></li>
+          <li><a href="#flexbox">Flexbox</a></li>
+          <li><a href="#grid">Grid</a></li>
+          <li><a href="#images">Images</a></li>
+          <li><a href="#cards">Cards</a></li>
+        </ul>
+      </nav>
+    </header> 
+
+    <main class="main">
+      <!-- Chương 10 -->
+      <section class="section" id="display">
+        <h2>Display</h2>
+        <span class="box">span 1</span>
+        <span class="box">span 2</span>
+        <span class="box">span 3</span>
+        <div class="box">div 1</div>
+        <div class="box box-hidden">div 2</div>
+        <div class="box">div 3</div>
+      </section>
+
+      <!-- Chương 11 -->
+      <section class="section" id="float">
+        <h2>Float</h2>
+        <div class="float-demo">
+          <img class="float-image" src="photo.svg" alt="Núi và mặt trời" />
+          <p>
+            Đoạn văn này sẽ chảy quanh bức ảnh khi ảnh được float. Hãy thử float
+            ảnh sang trái, sau đó sang phải, và quan sát chữ thay đổi ra sao.
+          </p>
+        </div>
+        <p class="after-float">Đoạn văn này phải luôn nằm bên dưới bức ảnh.</p>
+      </section>
+
+      <!-- Chương 12 -->
+      <section class="section" id="columns">
+        <h2>Columns</h2>
+        <div class="columns">
+          <h3>Tiêu đề bài báo</h3>
+          <p>
+            Báo giấy thường chia chữ thành nhiều cột vì dòng ngắn thì dễ đọc
+            hơn. CSS cũng làm được điều đó chỉ với một thuộc tính.
+          </p>
+          <p>
+            Trình duyệt tự chia nội dung vào các cột sao cho chiều cao gần bằng
+            nhau. Bạn không cần tự cắt đoạn văn ra từng phần.
+          </p>
+          <p>
+            Hãy thử thay đổi số cột, khoảng cách giữa các cột và đường kẻ ngăn
+            cách, rồi xem kết quả trên trình duyệt.
+          </p>
+        </div>
+      </section>
+
+      <!-- Chương 13 -->
+      <section class="section" id="position">
+        <h2>Position</h2>
+        <div class="position-parent">
+          <p>Khung cha</p>
+          <div class="box badge">Mới</div>
+        </div>
+      </section>
+
+      <!-- Chương 14 -->
+      <section class="section" id="flexbox">
+        <h2>Flexbox</h2>
+        <div class="flex-container">
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+          <div class="box">4</div>
+          <div class="box">5</div>
+          <div class="box">6</div>
+        </div>
+      </section>
+
+      <!-- Chương 15 -->
+      <section class="section" id="grid">
+        <h2>Grid</h2>
+        <div class="grid-container">
+          <div class="box grid-header">Header</div>
+          <div class="box grid-sidebar">Sidebar</div>
+          <div class="box grid-content">Content</div>
+          <div class="box grid-footer">Footer</div>
+        </div>
+      </section>
+
+      <!-- Chương 16 -->
+      <section class="section" id="images">
+        <h2>Images</h2>
+        <img class="photo" src="photo.svg" alt="Núi và mặt trời" />
+        <div class="banner">Ảnh nền</div>
+      </section>
+
+      <!-- Chương 17 + 18 -->
+      <section class="section" id="cards">
+        <h2>Cards</h2>
+        <div class="card-list">
+          <article class="card">
+            <h3>Card 1</h3>
+            <p>Mô tả ngắn.</p>
+            <a href="#cards">Xem thêm</a>
+          </article>
+          <article class="card">
+            <h3>Card 2</h3>
+            <p>Mô tả dài hơn một chút để các card có chiều cao khác nhau.</p>
+            <a href="#cards">Xem thêm</a>
+          </article>
+          <article class="card">
+            <h3>Card 3</h3>
+            <p>Mô tả ngắn.</p>
+            <a href="#cards">Xem thêm</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Trang luyện tập CSS Layout</p>
+      <a href="#top">Về đầu trang</a>
+    </footer>
+  </body>
+</html>
