@@ -1,13 +1,21 @@
 # CSS Lessons
 
-A hands-on practice project for learning CSS from the ground up. It follows a free, 11-hour beginner course in 24 chapters ([video](https://youtu.be/n4R2E7O-Ngo)). The goal is to finish every chapter and apply each new concept to the practice page in this repo.
+A hands-on practice project for learning CSS from the ground up. It follows a free, 11-hour beginner course in 24 chapters ([video](https://youtu.be/n4R2E7O-Ngo)). The goal is to finish every chapter and apply each new concept to the practice pages in this repo.
 
 ## Project structure
 
 ```
 css-lesson01/
-├── index.html   # Practice page: text, boxes, cards, table and form sections
-├── style.css    # All styles, written up lesson by lesson
+├── Fundamentals/    # Part 1, chapters 1–8: practice page
+│   ├── index.html
+│   └── style.css
+├── Mini-project/    # Chapter 9: "Góc Nhỏ Coffee" page
+│   ├── index.html
+│   └── style.css
+├── Layout/          # Part 2, chapters 10–18: layout practice page
+│   ├── index.html
+│   ├── photo.svg
+│   └── style.css
 └── README.md
 ```
 
@@ -15,20 +23,37 @@ css-lesson01/
 
 No build step or dependencies are needed.
 
-1. Open `index.html` in a browser, or
+1. Open the `index.html` of any folder in a browser, or
 2. Use a live-reload extension such as **Live Server** in VS Code to see changes as you save.
 
-## Practice page
+## Practice pages
 
-Each section of `index.html` is a playground for a group of CSS topics:
+### Fundamentals
 
 | Section | `id` | Topics to practise |
 |---|---|---|
 | Text | `#text` | Selectors, fonts, color, `line-height`, `text-align`, links, lists |
-| Box | `#boxes` | Box model, `display`, `position`, Flexbox, Grid |
-| Card | `#cards` | Borders, shadows, images, `:hover`, transitions, responsive layout |
+| Box | `#boxes` | Box model |
+| Card | `#cards` | Borders, shadows, images, `:hover` |
 | Table | `#table` | `border-collapse`, `:nth-child()`, row hover effects |
 | Form | `#form` | Attribute selectors, `:focus`, `:hover`, `:disabled` |
+
+### Mini project
+
+A small coffee shop page that puts chapters 1–8 together: header and navigation, hero, about, menu, recipe, contact and footer.
+
+### Layout
+
+| Section | `id` | Chapter |
+|---|---|---|
+| Display | `#display` | 10 |
+| Float | `#float` | 11 |
+| Columns | `#columns` | 12 |
+| Position | `#position` | 13 |
+| Flexbox | `#flexbox` | 14 |
+| Grid | `#grid` | 15 |
+| Images | `#images` | 16 |
+| Cards | `#cards` | 17–18 |
 
 ## Curriculum and progress
 
