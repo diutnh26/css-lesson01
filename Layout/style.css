@@ -44,6 +44,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  flex: 1 1 200px;
   color: var(--darker-butter);
   background-color: var(--plum);
   border-bottom: 1px solid var(--very-light-plum);
@@ -131,6 +133,7 @@ div.box {
 
 .nav-list li {
   display: inline-block;
+  flex-wrap: wrap;
   margin-right: 16px;
 }
 
@@ -216,6 +219,33 @@ div.box {
    - Cho box rộng 200px và dùng flex-wrap để xuống dòng
    - Cho một box giãn ra bằng flex-grow
 */
+.flex-container{
+  border: 2px dashed var(--plum);
+  min-height: 300px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.flex-container div.box{
+  flex-basis: 200px;
+  padding: 16px 32px;
+  border-radius: 0;
+  background-color: var(--cream);
+  color: var(--plum);
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-container div.box:last-child{
+  flex-grow: 1;
+}
 
 
 

@@ -52,7 +52,7 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 - [X] **11. Floats**: `float`, `clear`, wrapping text around images, the clearfix technique, `display: flow-root`
 - [X] **12. Columns**: multi-column text with `column-count`, `column-gap`, `column-rule`, `column-span`
 - [X] **13. Position**: `static`, `relative`, `absolute`, `fixed`, `sticky`; offsets (`top`, `right`, `bottom`, `left`); `z-index` and stacking context
-- [ ] **14. Flexbox**: flex container and items; `flex-direction`, `flex-wrap`, `justify-content`, `align-items`, `align-content`, `gap`; `flex-grow`, `flex-shrink`, `flex-basis`, `order`
+- [X] **14. Flexbox**: flex container and items; `flex-direction`, `flex-wrap`, `justify-content`, `align-items`, `align-content`, `gap`; `flex-grow`, `flex-shrink`, `flex-basis`, `order`
 - [ ] **15. Grid Layout**: `grid-template-columns`/`rows`, the `fr` unit, `repeat()`, `minmax()`, `grid-area`, `grid-template-areas`, line-based placement
 - [ ] **16. Images**: responsive images (`max-width: 100%`), `object-fit`, background images (`background-size`, `background-position`, `background-repeat`), gradients
 - [ ] **17. Media Queries**: mobile-first design, the viewport meta tag, `@media` with `min-width`/`max-width`, breakpoints, `prefers-color-scheme`
