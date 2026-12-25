@@ -20,6 +20,11 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-padding-top: 80px;
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: var(--plum);
   color: var(--plum);
@@ -44,6 +49,7 @@ body {
   border-bottom: 1px solid var(--very-light-plum);
   position: sticky;
   top: 0;
+  z-index: 1;
 }
 
 .nav-list {
@@ -115,7 +121,7 @@ span.box {
   margin: 8px auto;
 }
 
-div.box{
+div.box {
   border-radius: 12px;
 }
 
@@ -149,12 +155,12 @@ div.box{
    - .after-float: bỏ flow-root, thử dùng clear thay thế
 */
 
-.float-image{
+.float-image {
   float: left;
   margin: 0 12px 8px 0;
 }
 
-.float-demo{
+.float-demo {
   display: flow-root;
 }
 
@@ -170,17 +176,17 @@ div.box{
    - .columns h3: cho tiêu đề trải dài qua tất cả các cột
 */
 
-.columns{
-  columns: 3 200px;
-  column-gap: 4rem;
+.columns {
+  columns: 3 180px;
+  column-gap: 2rem;
   column-rule: 1px solid var(--plum);
 }
 
-.columns p{
+.columns p {
   break-inside: avoid;
 }
 
-.columns h3{
+.columns h3 {
   column-span: all;
   margin-bottom: 8px;
 }
@@ -191,6 +197,16 @@ div.box{
    - Bỏ position ở khung cha: .badge chạy đi đâu?
    - .header: dính ở đầu trang khi cuộn (cần thêm màu nền, z-index)
 */
+.position-parent {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 12px;
+}
 
 /* ---------- CHƯƠNG 14: FLEXBOX (#flexbox) ----------
    TODO:
@@ -200,6 +216,8 @@ div.box{
    - Cho box rộng 200px và dùng flex-wrap để xuống dòng
    - Cho một box giãn ra bằng flex-grow
 */
+
+
 
 /* ---------- CHƯƠNG 15: GRID (#grid) ----------
    TODO:
@@ -226,3 +244,32 @@ div.box{
    - .card: thêm ảnh, border-radius và box-shadow
    - Đẩy link "Xem thêm" xuống đáy để 3 card thẳng hàng
 */
+
+.footer{
+  font-weight: 700;
+  width: 100%;
+  margin-bottom: 0;
+  border-radius: 0;
+  padding: 4px 18px;
+  display: inline-flex;
+  justify-content: space-between;
+  position: sticky;
+  bottom: 0;
+  align-items: center;
+}
+
+.footer a{
+  font-weight: 400;
+  text-decoration: none;
+  font-size: 16px;
+  background-color: var(--plum);
+  color: var(--butter);
+  padding: 8px 24px;
+  border-radius: 28px;
+}
+
+.footer a:hover,
+.footer a:focus{
+  background-color: var(--light-plum);
+  color: var(--darker-butter);
+}
