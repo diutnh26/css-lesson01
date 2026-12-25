@@ -219,7 +219,7 @@ div.box {
    - Cho box rộng 200px và dùng flex-wrap để xuống dòng
    - Cho một box giãn ra bằng flex-grow
 */
-.flex-container{
+.flex-container {
   border: 2px dashed var(--plum);
   min-height: 300px;
   padding-top: 24px;
@@ -231,7 +231,7 @@ div.box {
   flex-wrap: wrap;
 }
 
-.flex-container div.box{
+.flex-container div.box {
   flex-basis: 200px;
   padding: 16px 32px;
   border-radius: 0;
@@ -243,11 +243,9 @@ div.box {
   align-items: center;
 }
 
-.flex-container div.box:last-child{
+.flex-container div.box:last-child {
   flex-grow: 1;
 }
-
-
 
 /* ---------- CHƯƠNG 15: GRID (#grid) ----------
    TODO:
@@ -255,6 +253,50 @@ div.box {
    - Header và Footer trải hết 2 cột
    - Làm lại bằng grid-template-areas
 */
+.grid-container div.box {
+  border-radius: 0;
+}
+
+.grid-container {
+  min-height: 500px;
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  grid-template-rows: 56px 1fr 56px;
+  gap: 4px;
+  grid-template-areas:
+    "hd hd"
+    "sb mn"
+    "ft ft";
+}
+
+.grid-header {
+  grid-area: hd;
+}
+
+.grid-footer {
+  grid-area: ft;
+}
+
+.grid-sidebar {
+  grid-area: sb;
+}
+
+.grid-main {
+  grid-area: mn;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  background-color: var(--cream);
+  gap: 4px;
+}
+
+.grid-header,
+.grid-sidebar,
+.grid-content,
+.grid-footer {
+  display: grid;
+  place-content: center;
+}
 
 /* ---------- CHƯƠNG 16: IMAGES (#images) ----------
    TODO:
@@ -275,7 +317,7 @@ div.box {
    - Đẩy link "Xem thêm" xuống đáy để 3 card thẳng hàng
 */
 
-.footer{
+.footer {
   font-weight: 700;
   width: 100%;
   margin-bottom: 0;
@@ -288,7 +330,7 @@ div.box {
   align-items: center;
 }
 
-.footer a{
+.footer a {
   font-weight: 400;
   text-decoration: none;
   font-size: 16px;
@@ -299,7 +341,7 @@ div.box {
 }
 
 .footer a:hover,
-.footer a:focus{
+.footer a:focus {
   background-color: var(--light-plum);
   color: var(--darker-butter);
 }
