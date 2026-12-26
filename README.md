@@ -79,7 +79,7 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 - [X] **13. Position**: `static`, `relative`, `absolute`, `fixed`, `sticky`; offsets (`top`, `right`, `bottom`, `left`); `z-index` and stacking context
 - [X] **14. Flexbox**: flex container and items; `flex-direction`, `flex-wrap`, `justify-content`, `align-items`, `align-content`, `gap`; `flex-grow`, `flex-shrink`, `flex-basis`, `order`
 - [X] **15. Grid Layout**: `grid-template-columns`/`rows`, the `fr` unit, `repeat()`, `minmax()`, `grid-area`, `grid-template-areas`, line-based placement
-- [ ] **16. Images**: responsive images (`max-width: 100%`), `object-fit`, background images (`background-size`, `background-position`, `background-repeat`), gradients
+- [X] **16. Images**: responsive images (`max-width: 100%`), `object-fit`, background images (`background-size`, `background-position`, `background-repeat`), gradients
 - [ ] **17. Media Queries**: mobile-first design, the viewport meta tag, `@media` with `min-width`/`max-width`, breakpoints, `prefers-color-scheme`
 - [ ] **18. Card Project**: build responsive cards with Flexbox/Grid, images, shadows and media queries
 
