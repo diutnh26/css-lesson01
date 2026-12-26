@@ -34,13 +34,12 @@ body {
 }
 
 .main {
-  width: 100%;
+  width: min(100% - 24px, 1100px); /* cách mỗi bên 12px, tối đa 1100px */
   margin: 16px auto;
-  padding: 0 12px;
 }
 
 .header {
-  padding: 4px 18px;
+  padding: 4px 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -59,7 +58,7 @@ body {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 0 16px;
+  gap: 0 18px;
 }
 
 a {
@@ -342,9 +341,32 @@ div.box {
    - .card: thêm ảnh, border-radius và box-shadow
    - Đẩy link "Xem thêm" xuống đáy để 3 card thẳng hàng
 */
+.card {
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+  background-image:
+    linear-gradient(rgb(46 16 41 / 0.7), rgb(46 16 41 / 0.7)), url(photo.svg);
+  background-position: center;
+  background-size: cover;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.4);
+}
+
+.card p {
+  margin-bottom: 12px;
+}
+
+.card a {
+  color: var(--cream);
+  margin-top: auto;
+  align-self: flex-start;
+}
 
 .footer {
-  padding: 4px 18px;
+  font-size: 1rem;
+  padding: 4px 12px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -353,6 +375,8 @@ div.box {
   font-weight: 700;
   background-color: var(--butter);
   z-index: 2;
+  position: sticky;
+  bottom: 0;
 }
 
 .footer a {
@@ -361,7 +385,7 @@ div.box {
   font-size: 1rem;
   background-color: var(--plum);
   color: var(--butter);
-  padding: 8px 24px;
+  padding: 4px 18px;
   border-radius: 28px;
 }
 
@@ -375,31 +399,22 @@ div.box {
     background-color: var(--light-plum);
     color: var(--darker-butter);
   }
+  .card a:hover {
+    color: var(--darker-butter);
+  }
 }
 
 /* ---------- BREAKPOINTS (chương 17): luôn để ở cuối file ---------- */
 @media (min-width: 600px) {
   html {
-    scroll-padding-top: 60px;
-  }
-  .main {
-    width: 85%;
-    margin: 16px auto;
-    padding: 0;
-  }
-  .section {
-    padding: 16px;
+    scroll-padding-top: 100px;
   }
   .header {
     position: sticky;
     top: 0;
   }
-  .header .logo {
-    font-size: 1.5rem;
-  }
-  .footer {
-    position: sticky;
-    bottom: 0;
+  .nav-list li a {
+    padding: 4px 0;
   }
   .banner {
     min-height: 280px;
@@ -427,23 +442,13 @@ div.box {
     scroll-padding-top: 80px;
   }
   .main {
-    width: 75%;
     margin: 24px auto;
-    padding: 0;
   }
   .section {
     padding: 24px;
   }
-  .header {
-    position: sticky;
-    top: 0;
-  }
   .header .logo {
     font-size: 2rem;
-  }
-  .footer {
-    position: sticky;
-    bottom: 0;
   }
   .banner {
     min-height: 320px;
@@ -452,3 +457,25 @@ div.box {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* @media (prefers-color-scheme: dark) {
+  .section {
+    background-color: #2e1029;
+    color: var(--butter);
+  }
+  h2 {
+    border-color: currentColor;
+  }
+  .float-demo,
+  .columns,
+  .position-parent,
+  .flex-container,
+  .grid-container {
+    background-color: var(--plum);
+    border-color: var(--very-light-plum);
+    column-rule-color: var(--very-light-plum);
+  }
+  .banner {
+    color: var(--plum);
+  }
+} */

@@ -81,7 +81,7 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 - [X] **15. Grid Layout**: `grid-template-columns`/`rows`, the `fr` unit, `repeat()`, `minmax()`, `grid-area`, `grid-template-areas`, line-based placement
 - [X] **16. Images**: responsive images (`max-width: 100%`), `object-fit`, background images (`background-size`, `background-position`, `background-repeat`), gradients
 - [X] **17. Media Queries**: mobile-first design, the viewport meta tag, `@media` with `min-width`/`max-width`, breakpoints, `prefers-color-scheme`
-- [ ] **18. Card Project**: build responsive cards with Flexbox/Grid, images, shadows and media queries
+- [X] **18. Card Project**: build responsive cards with Flexbox/Grid, images, shadows and media queries
 
 ### Part 3: Advanced CSS
 
