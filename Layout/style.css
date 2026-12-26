@@ -21,7 +21,7 @@
 }
 
 html {
-  scroll-padding-top: 80px;
+  scroll-padding-top: 16px;
   scroll-behavior: smooth;
 }
 
@@ -33,10 +33,10 @@ body {
   line-height: 1.5;
 }
 
-.main,
-.footer {
-  width: 75%;
-  margin: 24px auto;
+.main {
+  width: 100%;
+  margin: 16px auto;
+  padding: 0 12px;
 }
 
 .header {
@@ -45,32 +45,40 @@ body {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  flex: 1 1 200px;
   color: var(--darker-butter);
   background-color: var(--plum);
   border-bottom: 1px solid var(--very-light-plum);
-  position: sticky;
-  top: 0;
   z-index: 2;
+}
+
+.header .logo {
+  font-size: 1.5rem;
 }
 
 .nav-list {
   list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
 }
 
 a {
   color: var(--plum);
 }
 
-a:hover,
 a:focus {
   color: var(--light-plum);
 }
 
-.section,
-.footer {
+@media (hover: hover) {
+  a:hover {
+    color: var(--light-plum);
+  }
+}
+
+.section {
   margin-bottom: 24px;
-  padding: 24px;
+  padding: 16px;
   background-color: var(--butter);
   border-radius: 12px;
 }
@@ -101,7 +109,8 @@ h2 {
 }
 
 .float-image {
-  width: 200px;
+  width: 40%;
+  max-width: 200px;
 }
 
 /* =========================================================
@@ -131,24 +140,20 @@ div.box {
   visibility: hidden;
 }
 
-.nav-list li {
-  display: inline-block;
-  flex-wrap: wrap;
-  margin-right: 16px;
-}
-
-.nav-list li:last-child {
-  margin-right: 0;
-}
-
 .nav-list li a {
+  display: inline-block;
+  padding: 10px 0; /* vùng bấm cao khoảng 44px */
+  font-size: 1rem;
   color: var(--butter);
   text-decoration: none;
+  border-bottom: 2px solid transparent;
 }
 
-.nav-list li a:hover {
-  color: var(--cream);
-  border-bottom: 1px solid var(--butter);
+@media (hover: hover) {
+  .nav-list li a:hover {
+    color: var(--cream);
+    border-bottom: 2px solid var(--cream);
+  }
 }
 
 /* ---------- CHƯƠNG 11: FLOAT (#float) ----------
@@ -165,12 +170,6 @@ div.box {
 
 .float-demo {
   display: flow-root;
-}
-
-.float-demo::after {
-  content: "";
-  display: block;
-  clear: both;
 }
 
 /* ---------- CHƯƠNG 12: COLUMNS (#columns) ----------
@@ -260,13 +259,14 @@ div.box {
 .grid-container {
   min-height: 500px;
   display: grid;
-  grid-template-columns: 1fr 3fr;
-  grid-template-rows: 56px 1fr 56px;
+  grid-template-columns: 1fr;
+  grid-template-rows: minmax(56px, auto) auto 1fr minmax(56px, auto);
   gap: 4px;
   grid-template-areas:
-    "hd hd"
-    "sb mn"
-    "ft ft";
+    "hd"
+    "sb"
+    "mn"
+    "ft";
 }
 
 .grid-header {
@@ -284,8 +284,8 @@ div.box {
 .grid-main {
   grid-area: mn;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr;
+  grid-auto-rows: 1fr; /* các hàng cao bằng nhau */
   background-color: var(--cream);
   gap: 4px;
 }
@@ -305,32 +305,37 @@ div.box {
    - .banner: đặt height, dùng photo.svg làm ảnh nền
 */
 
-.photo{
+.photo {
   display: block;
   width: 100%;
   height: 200px;
   object-fit: cover; /* đổi sang contain để so sánh */
+  object-position: center 30%; /* giữ trọn mặt trời trên màn hình rộng */
   border-radius: 12px;
   margin-bottom: 16px;
 }
 
-.banner{
+.banner {
   font-weight: 600;
-  text-shadow: #4a1942;
-  max-width: 100%;
-  min-height: 320px;
+  text-shadow: 0 1px 2px var(--cream);
+  min-height: 200px;
   border-radius: 12px;
   background:
     linear-gradient(rgb(249 232 177 / 0.5), rgb(148 82 148 / 0.1)),
     url(photo.svg) center / cover no-repeat;
 }
 
-
 /* ---------- CHƯƠNG 17: MEDIA QUERIES ----------
    TODO (mobile-first):
    - .card-list: 1 cột trên điện thoại
    - Từ 600px: 2 cột. Từ 900px: 3 cột
+   Các breakpoint nằm ở cuối file để không bị style gốc ghi đè.
 */
+.card-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
 
 /* ---------- CHƯƠNG 18: CARD PROJECT (#cards) ----------
    TODO:
@@ -339,31 +344,111 @@ div.box {
 */
 
 .footer {
-  font-weight: 700;
-  width: 100%;
-  margin-bottom: 0;
-  border-radius: 0;
   padding: 4px 18px;
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  position: sticky;
-  bottom: 0;
   align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  background-color: var(--butter);
   z-index: 2;
 }
 
 .footer a {
   font-weight: 400;
   text-decoration: none;
-  font-size: 16px;
+  font-size: 1rem;
   background-color: var(--plum);
   color: var(--butter);
   padding: 8px 24px;
   border-radius: 28px;
 }
 
-.footer a:hover,
 .footer a:focus {
   background-color: var(--light-plum);
   color: var(--darker-butter);
+}
+
+@media (hover: hover) {
+  .footer a:hover {
+    background-color: var(--light-plum);
+    color: var(--darker-butter);
+  }
+}
+
+/* ---------- BREAKPOINTS (chương 17): luôn để ở cuối file ---------- */
+@media (min-width: 600px) {
+  html {
+    scroll-padding-top: 60px;
+  }
+  .main {
+    width: 85%;
+    margin: 16px auto;
+    padding: 0;
+  }
+  .section {
+    padding: 16px;
+  }
+  .header {
+    position: sticky;
+    top: 0;
+  }
+  .header .logo {
+    font-size: 1.5rem;
+  }
+  .footer {
+    position: sticky;
+    bottom: 0;
+  }
+  .banner {
+    min-height: 280px;
+  }
+
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-container {
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: minmax(56px, auto) 1fr minmax(56px, auto);
+    grid-template-areas:
+      "hd hd"
+      "sb mn"
+      "ft ft";
+  }
+
+  .grid-main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  html {
+    scroll-padding-top: 80px;
+  }
+  .main {
+    width: 75%;
+    margin: 24px auto;
+    padding: 0;
+  }
+  .section {
+    padding: 24px;
+  }
+  .header {
+    position: sticky;
+    top: 0;
+  }
+  .header .logo {
+    font-size: 2rem;
+  }
+  .footer {
+    position: sticky;
+    bottom: 0;
+  }
+  .banner {
+    min-height: 320px;
+  }
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
