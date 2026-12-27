@@ -16,6 +16,10 @@ css-lesson01/
 │   ├── index.html
 │   ├── photo.svg
 │   └── style.css
+├── card-project/    # Chapter 18: "Our Staff" responsive cards
+│   ├── images/
+│   ├── index.html
+│   └── style.css
 └── README.md
 ```
 
@@ -54,6 +58,16 @@ A small coffee shop page that puts chapters 1–8 together: header and navigatio
 | Grid | `#grid` | 15 |
 | Images | `#images` | 16 |
 | Cards | `#cards` | 17–18 |
+
+### Card project
+
+A mobile-first "Our Staff" page that puts Part 2 together: Grid for the page and the cards, Flexbox for the header and footer, responsive images and a background image.
+
+| Screen width | Layout |
+|---|---|
+| Below 768px | 1 column |
+| From 768px | 2 columns, sticky header |
+| From 1024px | 3 columns, centered, up to 1200px wide |
 
 ## Curriculum and progress
 
