@@ -99,7 +99,7 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 
 ### Part 3: Advanced CSS
 
-- [ ] **19. Pseudo-classes & Pseudo-elements**: `:hover`, `:focus`, `:nth-child()`, `:first-child`, `:not()`, form states; `::before`, `::after`, `::first-letter`, `::selection`
+- [X] **19. Pseudo-classes & Pseudo-elements**: `:hover`, `:focus`, `:nth-child()`, `:first-child`, `:not()`, form states; `::before`, `::after`, `::first-letter`, `::selection`
 - [ ] **20. Variables**: custom properties (`--name`), `var()` with fallbacks, `:root` scope, theming (for example, dark mode)
 - [ ] **21. Functions**: `calc()`, `min()`, `max()`, `clamp()` for fluid sizing; transforms: `translate()`, `rotate()`, `scale()`, `skew()`
 - [ ] **22. Animations**: `transition` (property, duration, timing function, delay); `@keyframes` and the `animation` properties; respecting `prefers-reduced-motion`
