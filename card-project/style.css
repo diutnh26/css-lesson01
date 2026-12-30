@@ -82,6 +82,10 @@ body {
   text-align: center;
 }
 
+.card:target {
+  border: 4px solid #dc68dc;
+}
+
 .card h2 {
   font-size: 2rem;
   color: #42561a;

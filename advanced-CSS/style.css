@@ -1,0 +1,387 @@
+/* =========================================================
+   PHẦN 1: NỀN TẢNG (chương 1–18), đã làm sẵn
+   ========================================================= */
+
+/* Bảng màu: tím mận đậm + vàng bơ nhạt */
+:root {
+  --plum: #4a1942;
+  --butter: #f9e8b1;
+  --darker-butter: #efd272;
+  --very-light-plum: #b77ab7;
+  --light-plum: #945294;
+  --cream: #fef9e9;
+}
+
+/* Reset: bỏ khoảng cách mặc định, width tính cả padding và border */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 16px;
+}
+
+body {
+  background-color: var(--plum);
+  color: var(--plum);
+  font-family: "Google Sans", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+a {
+  color: var(--plum);
+}
+
+h2 {
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--plum);
+}
+
+h3 {
+  margin-bottom: 8px;
+}
+
+.header {
+  padding: 4px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--darker-butter);
+  background-color: var(--plum);
+  border-bottom: 1px solid var(--very-light-plum);
+  z-index: 2;
+}
+
+.logo {
+  font-size: 1.5rem;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding: 10px 0; /* vùng bấm cao khoảng 44px */
+  font-size: 1rem;
+  color: var(--butter);
+  text-decoration: none;
+}
+
+.main {
+  width: min(100% - 24px, 1100px); /* cách mỗi bên 12px, tối đa 1100px */
+  margin: 16px auto;
+}
+
+.section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: var(--butter);
+  border-radius: 12px;
+}
+
+/* Khung viền bao quanh mỗi ví dụ */
+.demo {
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 2px solid var(--plum);
+  border-radius: 12px;
+  background-color: var(--cream);
+}
+
+.demo:last-child {
+  margin-bottom: 0;
+}
+
+.box {
+  padding: 12px;
+  border: 2px solid var(--plum);
+  border-radius: 12px;
+  background-color: var(--light-plum);
+  color: #fff;
+  text-align: center;
+}
+
+.footer {
+  padding: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  background-color: var(--butter);
+}
+
+/* Bố cục có sẵn cho các ví dụ */
+.pseudo-list {
+  list-style: none;
+}
+
+.pseudo-list li {
+  padding: 8px 12px;
+}
+
+.pseudo-form {
+  display: grid;
+  gap: 8px;
+}
+
+.pseudo-form input:not([type="checkbox"]) {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px 12px;
+  border: 2px solid var(--plum);
+  border-radius: 8px;
+}
+
+.theme-list {
+  display: grid;
+  gap: 16px;
+}
+
+.transform-list,
+.animation-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  align-items: center;
+  gap: 32px;
+  padding: 32px;
+  overflow: hidden; /* giữ các box đang di chuyển ở trong khung */
+}
+
+@media (min-width: 600px) {
+  html {
+    scroll-padding-top: 80px;
+  }
+  .header {
+    position: sticky;
+    top: 0;
+  }
+  .theme-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .main {
+    margin: 24px auto;
+  }
+  .section {
+    padding: 24px;
+  }
+  .logo {
+    font-size: 2rem;
+  }
+}
+
+/* =========================================================
+   PHẦN 2: ADVANCED CSS (chương 19–23), tự viết CSS dưới mỗi bài
+   ========================================================= */
+
+/* ---------- CHƯƠNG 19: PSEUDO (#pseudo) ----------
+   TODO, pseudo-class:
+   - .pseudo-list li: tô nền xen kẽ bằng :nth-child()
+   - Tạo kiểu riêng cho mục đầu và mục cuối
+   - Dùng :not() để chọn mọi mục trừ .done
+   - .pseudo-form input: thêm kiểu cho :focus-visible và :disabled
+   - So sánh :invalid và :user-invalid ở ô email
+   - Khi checkbox được :checked, đổi kiểu của span bên cạnh
+
+   TODO, pseudo-element:
+   - .pseudo-list li: thêm ký hiệu ở đầu bằng ::before
+   - .pseudo-text: phóng to chữ cái đầu bằng ::first-letter
+   - .quote: thêm dấu ngoặc kép bằng ::before và ::after
+   - Đổi màu chữ được bôi đen bằng ::selection
+*/
+.pseudo-list li:nth-child(even){
+  background-color: #eed5ee;
+}
+
+.pseudo-list li:first-child{
+  font-weight: 700;
+  background-color: #4a1942;
+  color: #fef9e9;
+  text-align: center;
+}
+
+.pseudo-list li:last-child{
+  font-weight: 700;
+  background-color: #4a1942;
+  color: #fef9e9;
+  text-align: center;
+}
+
+.pseudo-list li:not(.done){
+  border: 2px dashed #945294;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  margin-top: 12px;
+}
+
+.pseudo-list li:is(.done){
+  border: 2px dashed #3f743c;
+  border-radius: 999px;
+  background-color: #e2f6da;
+}
+
+.pseudo-form input{
+  outline: 3px solid transparent;
+}
+
+.pseudo-form input:user-invalid {
+  border-color: #bc1111;
+}
+
+.pseudo-form input:focus-visible{
+  outline: 3px solid #b77ab7;
+}
+
+.pseudo-form input:disabled{
+  background-color: #d0d0d0;
+  color: #5e5d5d;
+  cursor: not-allowed;
+}
+
+.pseudo-form input[type="checkbox"]:checked + span{
+  color:  #bc1111;
+  font-weight: 700;
+}
+
+.pseudo-form input[type="checkbox"]:checked{
+  accent-color: #bc1111;
+}
+
+
+.pseudo-list li::before{
+  content: "★ ";
+}
+
+.pseudo-text::first-letter{
+  font-size: 56px;
+  font-weight: 700;
+}
+
+.quote::before{
+  content: open-quote;
+  font-size: 32px;
+}
+
+.quote::after{
+  content: close-quote;
+  font-size: 32px;
+}
+
+::selection{
+  background-color: var(--plum);
+  color: var(--butter);
+}
+
+/* ---------- CHƯƠNG 20: VARIABLES (#variables) ----------
+   TODO:
+   - Các màu dưới đây đang viết cứng: chuyển chúng thành biến
+     (ví dụ --card-bg, --card-text) khai báo ngay trong .theme-card
+   - [data-theme="dark"]: chỉ đổi giá trị biến để có giao diện tối
+   - Dùng thử một biến chưa khai báo, kèm giá trị dự phòng trong var()
+   - Dùng prefers-color-scheme để đổi biến theo hệ điều hành
+*/
+.theme-card {
+  padding: 16px;
+  border: 2px solid #4a1942;
+  border-radius: 12px;
+  background-color: #fef9e9;
+  color: #4a1942;
+}
+
+.theme-card a {
+  color: #945294;
+}
+
+/* ---------- CHƯƠNG 21: FUNCTIONS (#functions) ----------
+   TODO, kích thước:
+   - .fluid-title: cỡ chữ co giãn bằng clamp()
+   - .fluid-box: thử lần lượt width với calc(), min() và max()
+   - Kéo hẹp trình duyệt và quan sát từng trường hợp
+
+   TODO, transform:
+   - .translate, .rotate, .scale, .skew: dùng đúng hàm theo tên class
+   - Kết hợp 2 hàm trên một box, rồi đổi thứ tự: kết quả có khác không?
+   - Thử thay đổi transform-origin của .rotate
+*/
+
+/* ---------- CHƯƠNG 22: ANIMATIONS (#animations) ----------
+   TODO:
+   - .button: thêm :hover và :focus-visible, rồi làm mượt bằng transition
+   - So sánh các timing function: ease, linear, ease-in-out
+   - .loader: tạo vòng xoay vô hạn bằng @keyframes
+   - .bounce: nảy lên xuống, thử animation-direction: alternate
+   - .fade-in: hiện dần một lần, thử animation-fill-mode
+   - Tắt chuyển động khi người dùng bật prefers-reduced-motion
+*/
+.button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--plum);
+  color: var(--butter);
+  cursor: pointer;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto;
+  border: 6px solid var(--butter);
+  border-top-color: var(--plum);
+  border-radius: 50%;
+}
+
+/* ---------- CHƯƠNG 23: ORGANIZATION (#organization) ----------
+   TODO:
+   - CSS dưới đây cố tình viết chưa tốt. Hãy tìm: selector quá dài,
+     tên class khó hiểu, các dòng bị lặp
+   - Đổi tên class theo BEM trong cả HTML và CSS
+     (ví dụ .product__title, .product__button--primary)
+   - Gộp phần chung của 2 nút vào một class
+   - Sắp xếp lại cả file: reset, variables, base, layout,
+     components, utilities
+*/
+#organization article.product h3.title {
+  font-size: 1.5rem;
+}
+
+#organization article.product p.big-red {
+  margin: 8px 0;
+  font-weight: 700;
+  color: #945294;
+}
+
+#organization article.product button.btn1 {
+  padding: 8px 20px;
+  border: 2px solid #4a1942;
+  border-radius: 8px;
+  background-color: #4a1942;
+  color: #f9e8b1;
+  cursor: pointer;
+}
+
+#organization article.product button.btn2 {
+  padding: 8px 20px;
+  border: 2px solid #4a1942;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #4a1942;
+  cursor: pointer;
+}

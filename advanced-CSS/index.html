@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Trang luyện tập Advanced CSS" />
+    <title>Luyện tập Advanced CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="logo">Advanced CSS</h1>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#pseudo">Pseudo</a></li>
+          <li><a href="#variables">Variables</a></li>
+          <li><a href="#functions">Functions</a></li>
+          <li><a href="#animations">Animations</a></li>
+          <li><a href="#organization">Organization</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main" id="top">
+      <!-- Chương 19 -->
+      <section class="section" id="pseudo">
+        <h2>Pseudo-classes &amp; Pseudo-elements</h2>
+
+        <h3>Danh sách</h3>
+        <ul class="demo pseudo-list">
+          <li>Mục 1</li>
+          <li>Mục 2</li>
+          <li class="done">Mục 3 (đã xong)</li>
+          <li>Mục 4</li>
+          <li>Mục 5</li>
+          <li>Mục 6</li>
+        </ul>
+
+        <h3>Form</h3>
+        <form class="demo pseudo-form">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="ban@example.com" required />
+          <label for="note">Ghi chú (đang khóa)</label>
+          <input type="text" id="note" value="Không sửa được" disabled />
+          <label class="check">
+            <input type="checkbox" />
+            <span>Tôi đồng ý</span>
+          </label>
+        </form>
+
+        <h3>Đoạn văn</h3>
+        <p class="demo pseudo-text">
+          Pseudo-element cho phép tạo kiểu cho một phần của phần tử, ví dụ chữ
+          cái đầu tiên hoặc đoạn chữ đang được bôi đen, mà không cần thêm thẻ
+          HTML nào.
+        </p>
+        <blockquote class="demo quote">Dấu ngoặc kép quanh câu này nên được tạo bằng CSS.</blockquote>
+      </section>
+
+      <!-- Chương 20 -->
+      <section class="section" id="variables">
+        <h2>Variables</h2>
+        <div class="theme-list">
+          <article class="theme-card">
+            <h3>Giao diện sáng</h3>
+            <p>Card này dùng giá trị mặc định của biến.</p>
+            <a href="#variables">Xem thêm</a>
+          </article>
+          <article class="theme-card" data-theme="dark">
+            <h3>Giao diện tối</h3>
+            <p>Card này chỉ đổi giá trị biến, không viết lại CSS.</p>
+            <a href="#variables">Xem thêm</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Chương 21 -->
+      <section class="section" id="functions">
+        <h2>Functions</h2>
+
+        <h3>Kích thước linh hoạt</h3>
+        <div class="demo">
+          <p class="fluid-title">Tiêu đề co giãn</p>
+          <div class="box fluid-box">Khung co giãn</div>
+        </div>
+
+        <h3>Transform</h3>
+        <div class="demo transform-list">
+          <div class="box translate">translate</div>
+          <div class="box rotate">rotate</div>
+          <div class="box scale">scale</div>
+          <div class="box skew">skew</div>
+        </div>
+      </section>
+
+      <!-- Chương 22 -->
+      <section class="section" id="animations">
+        <h2>Animations</h2>
+
+        <h3>Transition</h3>
+        <div class="demo">
+          <button class="button" type="button">Di chuột vào đây</button>
+        </div>
+
+        <h3>Keyframes</h3>
+        <div class="demo animation-list">
+          <div class="loader" role="img" aria-label="Đang tải"></div>
+          <div class="box bounce">Nảy</div>
+          <div class="box fade-in">Hiện dần</div>
+        </div>
+      </section>
+
+      <!-- Chương 23 -->
+      <section class="section" id="organization">
+        <h2>Organization</h2>
+        <!-- Tên class ở đây cố tình đặt chưa tốt, hãy đổi lại theo BEM -->
+        <article class="demo product">
+          <h3 class="title">Bạc xỉu</h3>
+          <p class="text">Nhiều sữa, ít cà phê, hợp với buổi sáng.</p>
+          <p class="big-red">35.000đ</p>
+          <button class="btn1" type="button">Đặt món</button>
+          <button class="btn2" type="button">Lưu lại</button>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Trang luyện tập Advanced CSS</p>
+      <a href="#top">Về đầu trang</a>
+    </footer>
+  </body>
+</html>
