@@ -10,6 +10,55 @@
   --very-light-plum: #b77ab7;
   --light-plum: #945294;
   --cream: #fef9e9;
+
+  /* Bảng màu tối */
+  --plum-dark: #f0d9ee;
+  --butter-dark: #2b1027;
+  --darker-butter-dark: #efd272;
+  --very-light-plum-dark: #a968a9;
+  --light-plum-dark: #d9b8d9;
+  --cream-dark: #3a1634;
+
+  /* Vai trò (giao diện sáng): các rule bên dưới chỉ dùng những biến này */
+  --page-bg: var(--plum);
+  --surface: var(--butter);
+  --surface-raised: var(--cream);
+  --border: var(--plum);
+  --text: var(--plum);
+  --text-muted: var(--light-plum);
+  --accent: var(--plum);
+  --on-accent: var(--butter);
+  --stripe: #eed5ee;
+  --success-bg: #e2f6da;
+  --success-border: #3f743c;
+  --error: #bc1111;
+  --disabled-bg: #d0d0d0;
+  --disabled-text: #5e5d5d;
+  --placeholder: #757575;
+
+  /* Để trình duyệt tự đổi màu input, checkbox, thanh cuộn */
+  color-scheme: light dark;
+}
+
+/* Giao diện tối theo hệ điều hành: chỉ đổi giá trị của các vai trò */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #1a0917;
+    --surface: var(--butter-dark);
+    --surface-raised: var(--cream-dark);
+    --border: var(--very-light-plum-dark);
+    --text: var(--plum-dark);
+    --text-muted: var(--light-plum-dark);
+    --accent: var(--darker-butter-dark);
+    --on-accent: var(--butter-dark);
+    --stripe: #54264c;
+    --success-bg: #1f3a1e;
+    --success-border: #7fbf7a;
+    --error: #f21d1d;
+    --disabled-bg: #4a3a47;
+    --disabled-text: #c4b5c1;
+    --placeholder: var(--light-plum-dark);
+  }
 }
 
 /* Reset: bỏ khoảng cách mặc định, width tính cả padding và border */
@@ -24,8 +73,8 @@ html {
 }
 
 body {
-  background-color: var(--plum);
-  color: var(--plum);
+  background-color: var(--page-bg);
+  color: var(--text);
   font-family: "Google Sans", sans-serif;
   font-size: 1.125rem;
   line-height: 1.5;
@@ -37,12 +86,12 @@ button {
 }
 
 a {
-  color: var(--plum);
+  color: var(--accent);
 }
 
 h2 {
   margin-bottom: 12px;
-  border-bottom: 2px solid var(--plum);
+  border-bottom: 2px solid var(--border);
 }
 
 h3 {
@@ -56,7 +105,7 @@ h3 {
   justify-content: space-between;
   align-items: center;
   color: var(--darker-butter);
-  background-color: var(--plum);
+  background-color: var(--page-bg);
   border-bottom: 1px solid var(--very-light-plum);
   z-index: 2;
 }
@@ -88,7 +137,7 @@ h3 {
 .section {
   margin-bottom: 24px;
   padding: 16px;
-  background-color: var(--butter);
+  background-color: var(--surface);
   border-radius: 12px;
 }
 
@@ -96,9 +145,9 @@ h3 {
 .demo {
   margin-bottom: 24px;
   padding: 16px;
-  border: 2px solid var(--plum);
+  border: 2px solid var(--border);
   border-radius: 12px;
-  background-color: var(--cream);
+  background-color: var(--surface-raised);
 }
 
 .demo:last-child {
@@ -107,7 +156,7 @@ h3 {
 
 .box {
   padding: 12px;
-  border: 2px solid var(--plum);
+  border: 2px solid var(--border);
   border-radius: 12px;
   background-color: var(--light-plum);
   color: #fff;
@@ -122,7 +171,7 @@ h3 {
   align-items: center;
   gap: 8px;
   font-size: 1rem;
-  background-color: var(--butter);
+  background-color: var(--surface);
 }
 
 /* Bố cục có sẵn cho các ví dụ */
@@ -143,7 +192,7 @@ h3 {
   width: 100%;
   max-width: 400px;
   padding: 8px 12px;
-  border: 2px solid var(--plum);
+  border: 2px solid var(--border);
   border-radius: 8px;
 }
 
@@ -206,87 +255,90 @@ h3 {
    - .quote: thêm dấu ngoặc kép bằng ::before và ::after
    - Đổi màu chữ được bôi đen bằng ::selection
 */
-.pseudo-list li:nth-child(even){
-  background-color: #eed5ee;
+.pseudo-list li:nth-child(even) {
+  background-color: var(--stripe);
 }
 
-.pseudo-list li:first-child{
+.pseudo-list li:first-child {
   font-weight: 700;
-  background-color: #4a1942;
-  color: #fef9e9;
+  background-color: var(--plum);
+  color: var(--cream);
   text-align: center;
 }
 
-.pseudo-list li:last-child{
+.pseudo-list li:last-child {
   font-weight: 700;
-  background-color: #4a1942;
-  color: #fef9e9;
+  background-color: var(--plum);
+  color: var(--cream);
   text-align: center;
 }
 
-.pseudo-list li:not(.done){
-  border: 2px dashed #945294;
+.pseudo-list li:not(.done) {
+  border: 2px dashed var(--text-muted);
   border-radius: 12px;
   margin-bottom: 12px;
   margin-top: 12px;
 }
 
-.pseudo-list li:is(.done){
-  border: 2px dashed #3f743c;
+.pseudo-list li:is(.done) {
+  border: 2px dashed var(--success-border);
   border-radius: 999px;
-  background-color: #e2f6da;
+  background-color: var(--success-bg);
 }
 
-.pseudo-form input{
+.pseudo-form input {
   outline: 3px solid transparent;
 }
 
+.pseudo-form input::placeholder {
+  color: var(--placeholder);
+}
+
 .pseudo-form input:user-invalid {
-  border-color: #bc1111;
+  border-color: var(--error);
 }
 
-.pseudo-form input:focus-visible{
-  outline: 3px solid #b77ab7;
+.pseudo-form input:focus-visible {
+  outline: 3px solid var(--very-light-plum);
 }
 
-.pseudo-form input:disabled{
-  background-color: #d0d0d0;
-  color: #5e5d5d;
+.pseudo-form input:disabled {
+  background-color: var(--disabled-bg);
+  color: var(--disabled-text);
   cursor: not-allowed;
 }
 
-.pseudo-form input[type="checkbox"]:checked + span{
-  color:  #bc1111;
+.pseudo-form input[type="checkbox"]:checked + span {
+  color: var(--error);
   font-weight: 700;
 }
 
-.pseudo-form input[type="checkbox"]:checked{
-  accent-color: #bc1111;
+.pseudo-form input[type="checkbox"]:checked {
+  accent-color: var(--error);
 }
 
-
-.pseudo-list li::before{
+.pseudo-list li::before {
   content: "★ ";
 }
 
-.pseudo-text::first-letter{
+.pseudo-text::first-letter {
   font-size: 56px;
   font-weight: 700;
 }
 
-.quote::before{
+.quote::before {
   content: open-quote;
   font-size: 32px;
 }
 
-.quote::after{
+.quote::after {
   content: close-quote;
   font-size: 32px;
 }
 
-::selection{
-  background-color: var(--plum);
-  color: var(--butter);
+::selection {
+  background-color: var(--accent);
+  color: var(--on-accent);
 }
 
 /* ---------- CHƯƠNG 20: VARIABLES (#variables) ----------
@@ -297,16 +349,33 @@ h3 {
    - Dùng thử một biến chưa khai báo, kèm giá trị dự phòng trong var()
    - Dùng prefers-color-scheme để đổi biến theo hệ điều hành
 */
+
 .theme-card {
+  --card-border: var(--border);
+  --text-color: var(--text);
+  --alt-text: var(--accent);
+  --background: var(--surface-raised);
   padding: 16px;
-  border: 2px solid #4a1942;
+  border: 2px solid var(--card-border);
   border-radius: 12px;
-  background-color: #fef9e9;
-  color: #4a1942;
+  background-color: var(--background);
+  color: var(--text-color);
 }
 
-.theme-card a {
-  color: #945294;
+.theme-card a{
+  color: var(--alt-text);
+}
+
+.theme-card[data-theme="dark"] {
+  --card-border: var(--very-light-plum);
+  --text-color: var(--cream);
+  --alt-text: var(--darker-butter);
+  --background: #3a1634;
+  --card-title: var(--very-light-plum);
+}
+
+.theme-card h3 {
+  color: var(--card-title, var(--alt-text));
 }
 
 /* ---------- CHƯƠNG 21: FUNCTIONS (#functions) ----------
@@ -334,8 +403,8 @@ h3 {
   padding: 10px 24px;
   border: none;
   border-radius: 999px;
-  background-color: var(--plum);
-  color: var(--butter);
+  background-color: var(--accent);
+  color: var(--on-accent);
   cursor: pointer;
 }
 
@@ -343,8 +412,8 @@ h3 {
   width: 48px;
   height: 48px;
   margin: 0 auto;
-  border: 6px solid var(--butter);
-  border-top-color: var(--plum);
+  border: 6px solid var(--surface);
+  border-top-color: var(--accent);
   border-radius: 50%;
 }
 
@@ -365,23 +434,23 @@ h3 {
 #organization article.product p.big-red {
   margin: 8px 0;
   font-weight: 700;
-  color: #945294;
+  color: var(--text-muted);
 }
 
 #organization article.product button.btn1 {
   padding: 8px 20px;
-  border: 2px solid #4a1942;
+  border: 2px solid var(--accent);
   border-radius: 8px;
-  background-color: #4a1942;
-  color: #f9e8b1;
+  background-color: var(--accent);
+  color: var(--on-accent);
   cursor: pointer;
 }
 
 #organization article.product button.btn2 {
   padding: 8px 20px;
-  border: 2px solid #4a1942;
+  border: 2px solid var(--accent);
   border-radius: 8px;
   background-color: transparent;
-  color: #4a1942;
+  color: var(--accent);
   cursor: pointer;
 }
