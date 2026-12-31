@@ -362,7 +362,7 @@ h3 {
   color: var(--text-color);
 }
 
-.theme-card a{
+.theme-card a {
   color: var(--alt-text);
 }
 
@@ -389,6 +389,57 @@ h3 {
    - Kết hợp 2 hàm trên một box, rồi đổi thứ tự: kết quả có khác không?
    - Thử thay đổi transform-origin của .rotate
 */
+.fluid-title {
+  font-size: clamp(1.25rem, 0.75rem + 2.5vw, 2.25rem);
+}
+
+.fluid-box {
+  width: calc(80% - 12px);
+  margin-inline: auto;
+  margin-top: 12px;
+}
+
+.fluid-box {
+  width: min(100%, 400px);
+}
+
+.fluid-box {
+  width: max(50%, 120px);
+}
+
+.translate {
+  transition: transform 1s;
+}
+
+.translate:hover {
+  transform: translateX(12px) rotate(15deg);
+}
+
+.rotate {
+  transform-origin: top left;
+  transition: transform 1s;
+}
+
+.rotate:hover {
+  transform: rotate(8deg);
+}
+
+.scale {
+  transform-origin: top left;
+  transition: transform 0.3s;
+}
+
+.scale:hover {
+  transform: scale(0.875);
+}
+
+.skew{
+  transition: transform 0.3s;
+}
+
+.skew:hover {
+  transform: skew(20deg, 10deg);
+}
 
 /* ---------- CHƯƠNG 22: ANIMATIONS (#animations) ----------
    TODO:
