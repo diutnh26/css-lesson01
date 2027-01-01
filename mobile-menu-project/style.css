@@ -145,3 +145,150 @@ nav a:focus {
     transition: none;
   }
 }
+
+/* ---------- Nội dung trang ---------- */
+:root {
+  --blue: #345189;
+  --blue-dark: #22365e;
+  --blue-light: #e9eef8;
+  --border: #c9d4ea;
+  --text: #26304a;
+}
+
+body {
+  background-color: var(--blue-light);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.main {
+  width: min(100% - 1.5rem, 60rem); /* cách mỗi bên 0.75rem, tối đa 60rem */
+  margin: 0 auto 1.5rem;
+  flex-grow: 1; /* đẩy footer xuống đáy khi trang ngắn */
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+  scroll-margin-top: 6rem; /* "Về đầu trang" cuộn lên hết, thấy cả header */
+}
+
+.section {
+  padding: 1.25rem;
+  background-color: #fff;
+  border-radius: 0.75rem;
+  scroll-margin-top: 1rem;
+}
+
+.section h2 {
+  margin-bottom: 0.5rem;
+  color: var(--blue);
+  line-height: 1.25;
+}
+
+.section a {
+  color: var(--blue);
+}
+
+/* Giới thiệu */
+.hero {
+  padding: 2.5rem 1.25rem;
+  background-image: linear-gradient(135deg, var(--blue), var(--blue-dark));
+  color: #fff;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #fff;
+  font-size: clamp(1.75rem, 1.25rem + 2.5vw, 2.75rem);
+}
+
+.hero p {
+  max-width: 45ch;
+  margin: 0 auto 1.5rem;
+}
+
+.hero .hero-link {
+  display: inline-block;
+  padding: 0.625rem 1.5rem;
+  border-radius: 999px;
+  background-color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease-out;
+}
+
+.hero-link:hover {
+  transform: translateY(-2px);
+}
+
+.hero-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Đồ uống */
+.drink-list {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.drink {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.price {
+  margin-top: auto; /* giá luôn nằm ở đáy thẻ */
+  padding-top: 0.5rem;
+  color: var(--blue);
+  font-weight: 700;
+}
+
+/* Giờ mở cửa và liên hệ */
+.info {
+  display: grid;
+  gap: 1rem;
+}
+
+.hours-time {
+  color: var(--blue);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background-color: var(--blue-dark);
+  color: #fff;
+}
+
+.footer a {
+  color: #fff;
+}
+
+@media (min-width: 600px) {
+  .drink-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .info {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-link {
+    transition: none;
+  }
+
+  .hero-link:hover {
+    transform: none;
+  }
+}

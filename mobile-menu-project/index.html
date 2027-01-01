@@ -21,8 +21,8 @@
       <section class="header-section">
         <h1 class="logo">Tiệm Cà Phê Mận</h1>
 
-        <button class="menu-button">
-          <div class="menu-icon"></div>
+        <button class="menu-button" type="button" aria-label="Menu">
+          <span class="menu-icon"></span>
         </button>
       </section>
 
@@ -37,32 +37,49 @@
     </header>
 
     <main class="main" id="top">
-      <section class="section" id="about">
-        <h2>Giới thiệu</h2>
+      <section class="section hero" id="about">
+        <h2>Một góc nhỏ đầy nắng</h2>
         <p>
           Một tiệm cà phê nhỏ với vài chiếc bàn gỗ, nhạc nhẹ và nhiều ánh nắng
           buổi sáng.
         </p>
+        <a class="hero-link" href="#drinks">Xem đồ uống</a>
       </section>
 
       <section class="section" id="drinks">
         <h2>Đồ uống</h2>
-        <ul>
-          <li>Cà phê sữa đá</li>
-          <li>Bạc xỉu</li>
-          <li>Trà mận</li>
+        <ul class="drink-list">
+          <li class="drink">
+            <h3>Cà phê sữa đá</h3>
+            <p>Đậm vị cà phê, thêm sữa đặc béo ngọt.</p>
+            <p class="price">29.000đ</p>
+          </li>
+          <li class="drink">
+            <h3>Bạc xỉu</h3>
+            <p>Nhiều sữa, ít cà phê, hợp với buổi sáng.</p>
+            <p class="price">35.000đ</p>
+          </li>
+          <li class="drink">
+            <h3>Trà mận</h3>
+            <p>Chua ngọt thanh mát, món riêng của tiệm.</p>
+            <p class="price">39.000đ</p>
+          </li>
         </ul>
       </section>
 
-      <section class="section" id="hours">
-        <h2>Giờ mở cửa</h2>
-        <p>Thứ Hai đến Chủ Nhật, 7:00 – 22:00.</p>
-      </section>
+      <div class="info">
+        <section class="section" id="hours">
+          <h2>Giờ mở cửa</h2>
+          <p>Thứ Hai đến Chủ Nhật</p>
+          <p class="hours-time">7:00 – 22:00</p>
+        </section>
 
-      <section class="section" id="contact">
-        <h2>Liên hệ</h2>
-        <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
-      </section>
+        <section class="section" id="contact">
+          <h2>Liên hệ</h2>
+          <p>Đặt bàn hoặc góp ý, hãy gửi email cho tiệm:</p>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+        </section>
+      </div>
     </main>
 
     <footer class="footer">
