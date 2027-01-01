@@ -103,8 +103,8 @@ Tick a box when the chapter is finished and its ideas have been applied in this 
 - [X] **20. Variables**: custom properties (`--name`), `var()` with fallbacks, `:root` scope, theming (for example, dark mode)
 - [X] **21. Functions**: `calc()`, `min()`, `max()`, `clamp()` for fluid sizing; transforms: `translate()`, `rotate()`, `scale()`, `skew()`
 - [X] **22. Animations**: `transition` (property, duration, timing function, delay); `@keyframes` and the `animation` properties; respecting `prefers-reduced-motion`
-- [ ] **23. Organization**: organizing a stylesheet (reset, variables, base, layout, components, utilities); naming conventions such as BEM; keeping CSS readable and reusable
-- [ ] **24. Final Project**: build a complete, responsive multi-section website from scratch
+- [X] **23. Organization**: organizing a stylesheet (reset, variables, base, layout, components, utilities); naming conventions such as BEM; keeping CSS readable and reusable
+- [X] **24. Final Project**: build a complete, responsive multi-section website from scratch
 
 ## Key ideas to remember
 
