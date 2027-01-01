@@ -196,6 +196,7 @@ body {
   padding: 0.5rem 1rem;
   background-color: var(--accent-yellow);
   color: var(--text-dark);
+  font-weight: bold;
   border: 1px solid var(--accent-yellow-dark);
   border-radius: 999px;
   text-decoration: none;
@@ -206,6 +207,7 @@ body {
 .hero__btn:hover,
 .hero__btn:focus-visible {
   background-color: var(--accent-yellow-dark);
+  color: var(--text);
   transform: scale(1.05);
 }
 
