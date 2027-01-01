@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The official website for The Little Taco Shop"
+    />
+    <title>The Little Taco Shop</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <input type="checkbox" class="checkbox" id="menu-toggle" aria-label="Open menu" />
+      <!-- Checkbox ghi nhớ trạng thái menu -->
+      <section class="header-section">
+        <h1 class="logo">Little Taco Shop</h1>
+        <label for="menu-toggle" class="menu-btn">
+          <span class="menu-icon"></span>
+        </label>
+      </section>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li>
+            <a href="#menu">Menu</a>
+          </li>
+          <li>
+            <a href="hours.html">Hours</a>
+          </li>
+          <li>
+            <a href="contact.html">Contact</a>
+          </li>
+          <li>
+            <a href="about.html">About</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero__content">
+          <h2 class="hero__h2">¡Bienvenidos!</h2>
+          <p class="hero__lead">
+            Crunchy or soft, our tacos start at just $1.50.
+          </p>
+          <a class="hero__btn" href="#menu">View our menu</a>
+        </div>
+        <div class="hero__image">
+          <img
+            src="img/banner.svg"
+            alt="Tacos and a drink"
+            width="600"
+            height="500"
+          />
+        </div>
+      </section>
+
+      <section class="main__section menu" id="menu">
+        <h2 class="menu__h2">Our Menu</h2>
+        <table class="menu__container">
+          <caption class="offscreen">
+            Our Tacos
+          </caption>
+          <thead>
+            <tr>
+              <th class="menu__header" scope="col">Tacos</th>
+              <th class="menu__header" scope="col">Quantity</th>
+              <th class="menu__header" scope="col">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th class="menu__item menu__cr" scope="row" rowspan="3">
+                Crunchy
+              </th>
+              <td class="menu__item quant">1</td>
+              <td class="menu__item price">$1.50</td>
+            </tr>
+            <tr>
+              <td class="menu__item quant">2</td>
+              <td class="menu__item price">$2.50</td>
+            </tr>
+            <tr>
+              <td class="menu__item quant">3</td>
+              <td class="menu__item price">$3.25</td>
+            </tr>
+            <tr>
+              <th class="menu__item menu__sf" scope="row" rowspan="3">Soft</th>
+              <td class="menu__item quant">1</td>
+              <td class="menu__item price">$2.00</td>
+            </tr>
+            <tr>
+              <td class="menu__item quant">2</td>
+              <td class="menu__item price">$3.50</td>
+            </tr>
+            <tr>
+              <td class="menu__item quant">3</td>
+              <td class="menu__item price">$4.50</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td class="menu__item menu__cs" colspan="3">
+                Chips &amp; Salsa $2
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+        <p class="center">
+          <a href="#">Back to top</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        <span class="nowrap">Copyright &copy; <time id="year"></time></span>
+        <span class="nowrap">Little Taco Shop</span>
+      </p>
+    </footer>
+  </body>
+</html>
